@@ -265,8 +265,6 @@ Through this project, I learned:
 
 **Ayush Sharma**
 
-M.Tech in Artificial Intelligence and Machine Learning  
-
 GitHub: https://github.com/Ayush-Sharmaaa
 
 ---
