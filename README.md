@@ -265,6 +265,8 @@ Through this project, I learned:
 
 **Ayush Sharma**
 
+Engineering in AI & Machine Learning.
+
 GitHub: https://github.com/Ayush-Sharmaaa
 
 ---
